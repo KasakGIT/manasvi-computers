@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manasvi Computers — Laptop & Desktop Repair, Powai</title>
+<meta name="description" content="On-site laptop & desktop repair in Powai, Mumbai. 16+ years experience. Fast, affordable, doorstep service. Call Manoj: 9076335902">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Instrument+Sans:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --ink: #0f0f0d;
+    --paper: #f5f2eb;
+    --accent: #d94f2b;
+    --accent2: #1a3a5c;
+    --muted: #7a7670;
+    --border: #d8d4cb;
+    --white: #ffffff;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Instrument Sans', sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: var(--paper);
+    border-bottom: 1px solid var(--border);
+    padding: 0 2rem;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 60px;
+  }
+  .nav-logo {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800; font-size: 1.1rem;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .nav-logo span { color: var(--accent); }
+  .nav-cta {
+    background: var(--accent);
+    color: var(--white);
+    border: none;
+    padding: 0.5rem 1.25rem;
+    border-radius: 4px;
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+  .nav-cta:hover { background: #b93f20; }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    padding: 100px 2rem 4rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .hero-tag {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    padding: 0.25rem 0.75rem;
+    border-radius: 2px;
+    margin-bottom: 1.5rem;
+  }
+
+  h1 {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    margin-bottom: 1.5rem;
+  }
+  h1 em {
+    font-style: normal;
+    color: var(--accent);
+  }
+
+  .hero-desc {
+    font-size: 1.1rem;
+    color: var(--muted);
+    margin-bottom: 2rem;
+    max-width: 440px;
+    line-height: 1.7;
+  }
+
+  .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; }
+
+  .btn-primary {
+    background: var(--ink);
+    color: var(--white);
+    padding: 0.875rem 1.75rem;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.15s;
+    display: inline-block;
+  }
+  .btn-primary:hover { background: var(--accent); transform: translateY(-1px); }
+
+  .btn-secondary {
+    color: var(--ink);
+    font-size: 1rem;
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 2px;
+    transition: color 0.2s, border-color 0.2s;
+  }
+  .btn-secondary:hover { color: var(--accent); border-color: var(--accent); }
+
+  /* HERO CARD */
+  .hero-visual {
+    position: relative;
+  }
+  .stat-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 2rem;
+  }
+  .stat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+  .stat-item {}
+  .stat-num {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 2.25rem;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 0.25rem;
+  }
+  .stat-label {
+    font-size: 0.8rem;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .stat-divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 1.5rem 0;
+  }
+  .availability {
+    display: flex; align-items: center; gap: 0.5rem;
+    font-size: 0.875rem; font-weight: 500;
+  }
+  .dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: #22c55e;
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; } 50% { opacity: 0.4; }
+  }
+  .badge-row {
+    display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 1rem;
+  }
+  .badge {
+    font-size: 0.75rem;
+    background: #f0ece3;
+    color: var(--ink);
+    padding: 0.3rem 0.7rem;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+  }
+
+  /* SECTION TITLES */
+  .section { padding: 5rem 2rem; max-width: 1100px; margin: 0 auto; }
+  .section-label {
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.75rem;
+  }
+  h2 {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    margin-bottom: 1rem;
+  }
+  .section-sub {
+    font-size: 1rem;
+    color: var(--muted);
+    max-width: 500px;
+    margin-bottom: 3rem;
+  }
+
+  /* SERVICES */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+  }
+  .service-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.75rem;
+    transition: transform 0.2s, border-color 0.2s;
+    position: relative;
+    overflow: hidden;
+  }
+  .service-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--accent);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.25s;
+  }
+  .service-card:hover { transform: translateY(-4px); border-color: #b8b4ab; }
+  .service-card:hover::before { transform: scaleX(1); }
+  .service-icon {
+    width: 40px; height: 40px;
+    background: #f0ece3;
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+  }
+  .service-name {
+    font-family: 'Syne', sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+  }
+  .service-desc { font-size: 0.875rem; color: var(--muted); line-height: 1.6; }
+
+  /* WHY */
+  .why-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+  }
+  .why-list { list-style: none; }
+  .why-item {
+    display: flex; gap: 1rem; align-items: flex-start;
+    padding: 1.25rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .why-item:first-child { border-top: 1px solid var(--border); }
+  .why-num {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 0.75rem;
+    color: var(--accent);
+    min-width: 24px;
+    padding-top: 3px;
+  }
+  .why-text h3 {
+    font-family: 'Syne', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+  }
+  .why-text p { font-size: 0.875rem; color: var(--muted); }
+  .why-visual {
+    background: var(--accent2);
+    border-radius: 12px;
+    padding: 2.5rem;
+    color: var(--white);
+  }
+  .why-visual-quote {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    line-height: 1.4;
+    margin-bottom: 1.5rem;
+  }
+  .why-visual-attr {
+    font-size: 0.8rem;
+    opacity: 0.7;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  /* AREA */
+  .area-box {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 2.5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+  }
+  .area-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+  .area-tag {
+    background: #f0ece3;
+    border: 1px solid var(--border);
+    padding: 0.4rem 0.9rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+  }
+  .area-note {
+    font-size: 0.875rem;
+    color: var(--muted);
+    margin-top: 1rem;
+    line-height: 1.6;
+  }
+  .area-cta-box { text-align: center; }
+  .area-cta-box p { color: var(--muted); font-size: 0.9rem; margin-bottom: 1.5rem; }
+  .phone-big {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 2rem;
+    color: var(--ink);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 1rem;
+    transition: color 0.2s;
+  }
+  .phone-big:hover { color: var(--accent); }
+
+  /* CONTACT */
+  .contact-section {
+    background: var(--ink);
+    padding: 5rem 2rem;
+    text-align: center;
+    color: var(--white);
+  }
+  .contact-inner { max-width: 600px; margin: 0 auto; }
+  .contact-section h2 { color: var(--white); margin-bottom: 0.75rem; }
+  .contact-section p { color: rgba(255,255,255,0.6); margin-bottom: 2.5rem; }
+  .contact-methods { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+  .contact-btn {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    padding: 0.875rem 1.75rem;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.2s;
+    font-family: 'Instrument Sans', sans-serif;
+  }
+  .contact-btn-call {
+    background: var(--accent);
+    color: var(--white);
+  }
+  .contact-btn-call:hover { background: #b93f20; transform: translateY(-2px); }
+  .contact-btn-wa {
+    background: #25d366;
+    color: var(--white);
+  }
+  .contact-btn-wa:hover { background: #1da851; transform: translateY(-2px); }
+
+  /* FOOTER */
+  footer {
+    background: var(--paper);
+    border-top: 1px solid var(--border);
+    padding: 2rem;
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+
+  /* DIVIDERS */
+  .full-divider {
+    border: none;
+    border-top: 1px solid var(--border);
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    .hero {
+      grid-template-columns: 1fr;
+      gap: 3rem;
+      padding-top: 80px;
+    }
+    .why-grid { grid-template-columns: 1fr; }
+    .area-box { grid-template-columns: 1fr; }
+    .stat-grid { grid-template-columns: 1fr 1fr; }
+    nav { padding: 0 1rem; }
+  }
+
+  /* FADE IN ANIMATION */
+  .fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 0.6s ease forwards;
+  }
+  @keyframes fadeUp {
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .fade-in:nth-child(1) { animation-delay: 0.1s; }
+  .fade-in:nth-child(2) { animation-delay: 0.2s; }
+  .fade-in:nth-child(3) { animation-delay: 0.35s; }
+  .fade-in:nth-child(4) { animation-delay: 0.5s; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">Manasvi<span>.</span></a>
+  <a href="tel:9076335902" class="nav-cta">Call Now</a>
+</nav>
+
+<!-- HERO -->
+<section style="background: var(--paper);">
+  <div class="hero">
+    <div>
+      <div class="hero-tag fade-in">Powai, Mumbai · On-Site Service</div>
+      <h1 class="fade-in">Your laptop fixed, <em>at your door.</em></h1>
+      <p class="hero-desc fade-in">16+ years of experience. Laptops, desktops, CCTV, networking — Manoj comes to you, anywhere in Powai.</p>
+      <div class="hero-actions fade-in">
+        <a href="tel:9076335902" class="btn-primary">📞 9076335902</a>
+        <a href="#services" class="btn-secondary">See services →</a>
+      </div>
+    </div>
+    <div class="hero-visual fade-in">
+      <div class="stat-card">
+        <div class="stat-grid">
+          <div class="stat-item">
+            <div class="stat-num">16+</div>
+            <div class="stat-label">Years experience</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">₹350</div>
+            <div class="stat-label">Starting rate</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">IIT</div>
+            <div class="stat-label">Ecosystem clients</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">0</div>
+            <div class="stat-label">Travel charges</div>
+          </div>
+        </div>
+        <hr class="stat-divider">
+        <div class="availability">
+          <div class="dot"></div>
+          Available for bookings today
+        </div>
+        <div class="badge-row">
+          <span class="badge">IIT Students</span>
+          <span class="badge">Corporates</span>
+          <span class="badge">Housing Societies</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="full-divider">
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <div class="section-label">What we fix</div>
+  <h2>Services</h2>
+  <p class="section-sub">All repairs done on-site at your home or office. No need to carry your device anywhere.</p>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">💻</div>
+      <div class="service-name">Laptop Repair</div>
+      <div class="service-desc">Screen replacement, keyboard issues, slow performance, OS reinstall, motherboard repair, battery replacement.</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🖥️</div>
+      <div class="service-name">Desktop Repair</div>
+      <div class="service-desc">Hardware upgrades, RAM/SSD installation, virus removal, OS setup, power supply issues.</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">📡</div>
+      <div class="service-name">Networking</div>
+      <div class="service-desc">WiFi setup, network switch configuration, LAN cabling, router installation for homes and offices.</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">📷</div>
+      <div class="service-name">CCTV Installation</div>
+      <div class="service-desc">End-to-end CCTV setup for homes, societies, and small businesses. Camera placement and DVR configuration.</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🔧</div>
+      <div class="service-name">Hardware Sales</div>
+      <div class="service-desc">RAM, SSDs, keyboards, mice, cables and peripherals — sourced and installed at competitive prices.</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🏢</div>
+      <div class="service-name">Corporate Support</div>
+      <div class="service-desc">IT maintenance for offices, bulk device servicing, AMC contracts for businesses and institutions.</div>
+    </div>
+  </div>
+</section>
+
+<hr class="full-divider">
+
+<!-- WHY -->
+<section class="section" id="why">
+  <div class="why-grid">
+    <div>
+      <div class="section-label">Why choose Manasvi</div>
+      <h2>Experience you can trust</h2>
+      <ul class="why-list">
+        <li class="why-item">
+          <span class="why-num">01</span>
+          <div class="why-text">
+            <h3>Doorstep service</h3>
+            <p>Manoj comes to your home or office. No carrying your device, no waiting at a shop.</p>
+          </div>
+        </li>
+        <li class="why-item">
+          <span class="why-num">02</span>
+          <div class="why-text">
+            <h3>Transparent pricing</h3>
+            <p>Starting at ₹350 for student visits. No hidden charges — you know the cost before work begins.</p>
+          </div>
+        </li>
+        <li class="why-item">
+          <span class="why-num">03</span>
+          <div class="why-text">
+            <h3>Trusted by institutions</h3>
+            <p>Serving IIT Bombay students, Jio, IDFC and housing societies across Powai for over a decade.</p>
+          </div>
+        </li>
+        <li class="why-item">
+          <span class="why-num">04</span>
+          <div class="why-text">
+            <h3>16+ years of expertise</h3>
+            <p>Solved thousands of repair cases across laptops, desktops, networking and CCTV systems.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div class="why-visual">
+      <div class="why-visual-quote">"Shops nearby charge ₹500–600 for the same work. Manoj fixes it at your door for ₹350."</div>
+      <div class="why-visual-attr">Powai customer, IIT ecosystem</div>
+      <hr style="border-color: rgba(255,255,255,0.15); margin: 1.5rem 0;">
+      <div style="font-size: 0.85rem; opacity: 0.8; line-height: 1.7;">
+        Cheaper than shop-based alternatives. Faster turnaround. No travel required on your end.
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="full-divider">
+
+<!-- SERVICE AREA -->
+<section class="section" id="area">
+  <div class="section-label">Where we come</div>
+  <h2>Service area</h2>
+  <p class="section-sub">Based in Powai — serving the full Powai–IIT–Hiranandani belt and surrounding areas.</p>
+  <div class="area-box">
+    <div>
+      <div style="font-weight: 500; margin-bottom: 0.5rem;">Covered localities</div>
+      <div class="area-tags">
+        <span class="area-tag">Powai</span>
+        <span class="area-tag">IIT Bombay Campus</span>
+        <span class="area-tag">Hiranandani Gardens</span>
+        <span class="area-tag">Chandivali</span>
+        <span class="area-tag">Andheri East</span>
+        <span class="area-tag">Vikhroli</span>
+        <span class="area-tag">Kanjurmarg</span>
+      </div>
+      <p class="area-note">Not sure if your area is covered? Just call — Manoj will let you know. No booking fees for enquiries.</p>
+    </div>
+    <div class="area-cta-box">
+      <p>Call or WhatsApp directly to book a visit</p>
+      <a href="tel:9076335902" class="phone-big">9076335902</a>
+      <a href="https://wa.me/919076335902?text=Hi%20Manoj%2C%20I%20need%20help%20with%20my%20laptop%2Fdesktop." class="btn-primary" style="display: inline-block; background: #25d366;">💬 WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT CTA -->
+<section class="contact-section" id="contact">
+  <div class="contact-inner">
+    <h2>Ready to get it fixed?</h2>
+    <p>Call Manoj directly or send a WhatsApp. He'll confirm a time and come to you — usually same day.</p>
+    <div class="contact-methods">
+      <a href="tel:9076335902" class="contact-btn contact-btn-call">📞 Call: 9076335902</a>
+      <a href="https://wa.me/919076335902?text=Hi%20Manoj%2C%20I%20need%20help%20with%20my%20laptop%2Fdesktop." class="contact-btn contact-btn-wa">💬 WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Manasvi Computers · Powai, Mumbai · 9076335902 · On-site laptop & desktop repair since 2008</p>
+</footer>
+
+</body>
+</html>
